@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Gastos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./scripts/calcula.js"></script>
+</head>
+<body>
+    <main><div class="container">
+        <form action="">
+            <h1> Controle de Gastos</h1>
+            <!-- <label for="entrada">Valor:</label> -->
+            <input type="text" id="entrada"><br>
+            <select id="tipo">
+                <option value="alimentacao">Alimentação</option>
+                <option value="transporte">Transporte</option>
+                <option value="lazer">Lazer</option>
+                <option value="outros">Outros</option>
+            </select><br>
+            <button id="adicionar" type="button" onclick="calcular(entrada)">Adicionar gasto</button>
+        </form>
+            <p id="alimentacao">Alimentação: R$0,0</p>
+            <p id="transporte">Transporte: R$0,0</p>
+            <p id="lazer">Lazer: R$0,0</p>
+            <p id="outros">Outros: R$0,0</p>
+            <p id="total">Total de gastos: R$0,0</p>
+    </main>    
+       
+</body>
+</html>
