@@ -1,0 +1,11 @@
+# Isso é um comentário: ignorar arquivos do sistema macOS e Windows
+.DS_Store
+Thumbs.db
+
+# Ignorar pastas de dependências (comum em projetos JavaScript)
+node_modules/
+
+# Digamos que você queira ignorar um arquivo específico de anotações suas
+minhas_notas.txt
+cola.js
+bla.js
