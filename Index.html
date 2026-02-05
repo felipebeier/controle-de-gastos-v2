@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Controle de Gastos</title>
     <link rel="stylesheet" href="style.css">
-    <script src="./scripts/calcula.js"></script>
+    <script type="module" src="./js/app.js"></script>
 </head>
 <body>
     <main><div class="container">
@@ -19,7 +19,7 @@
                 <option value="lazer">Lazer</option>
                 <option value="outros">Outros</option>
             </select><br>
-            <button id="adicionar" type="button" onclick="calcular(entrada)">Adicionar gasto</button>
+            <button id="adicionar" type="button">Adicionar gasto</button>
         </form>
             <p id="alimentacao">Alimentação: R$0,0</p>
             <p id="transporte">Transporte: R$0,0</p>
