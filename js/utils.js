@@ -4,3 +4,9 @@ export const formatarMoeda = (valor) => {
         currency: 'BRL',
     }).format(valor);
 };
+
+export const limparInput = (input)=>{
+    input.value = '';
+    input.focus();
+
+}

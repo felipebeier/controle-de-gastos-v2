@@ -1,6 +1,7 @@
 // app.js
 import { Gasto, ControleGastos } from './classes.js';
 import { formatarMoeda } from './utils.js';
+import {limparInput} from './utils.js'
 
 // 1. Criamos a "central de inteligência"
 const controle = new ControleGastos();
@@ -30,7 +31,7 @@ btnAdicionar.addEventListener("click", () => {
     // C. Mandar esse gasto para dentro da nossa lista no 'controle'
     controle.adicionarGasto(novoGasto);
 
-    // D. Atualizar a tela (veremos isso em seguida)
+    // D. Atualizar a tela 
     console.log("Lista atual de gastos:", controle.gastos);
     //Atualizando interface
     
@@ -45,6 +46,7 @@ btnAdicionar.addEventListener("click", () => {
     pLazer.textContent = `Lazer: ${formatarMoeda(totalLazer)}`;
     pOutros.textContent = `Outros: ${formatarMoeda(totalOutros)}`;
     pTotal.textContent = `Total: ${formatarMoeda(totalTotal)}`;
+    limparInput(inputValor);
 
 });
 /////////////////////////////////////
